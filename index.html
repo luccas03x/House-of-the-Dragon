@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<meta name="description" content="Carrossel com os dragões de House of the Dragon: Balerion, Syrax, Arrax, Caraxes, Seasmoke, Vermax e Vhagar." />
+		<meta name="theme-color" content="#000000" />
+		<title>House of the Dragon - Dragões</title>
+
+		<link rel="icon" href="./src/imagens/favicon.svg" type="image/svg+xml" />
+
+		<link rel="preconnect" href="https://fonts.googleapis.com" />
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+		<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500&display=swap" rel="stylesheet" />
+
+		<link rel="stylesheet" href="./src/css/reset.css" />
+		<link rel="stylesheet" href="./src/css/estilos.css" />
+		<link rel="stylesheet" href="./src/css/responsivo.css" />
+	</head>
+	<body>
+		<main>
+			<div class="carrossel" aria-hidden="true">
+				<img class="imagem ativa" src="./src/imagens/balerion.jpg" alt="Dragão Balerion" />
+				<img class="imagem" src="./src/imagens/syrax.jpg" alt="Dragão Syrax" />
+				<img class="imagem" src="./src/imagens/arrax.jpg" alt="Dragão Arrax" />
+				<img class="imagem" src="./src/imagens/caraxes.jpg" alt="Dragão Caraxes" />
+				<img class="imagem" src="./src/imagens/seasmoke.jpg" alt="Dragão Seasmoke" />
+				<img class="imagem" src="./src/imagens/vermax.jpg" alt="Dragão Vermax" />
+				<img class="imagem" src="./src/imagens/vhagar.jpg" alt="Dragão Vhagar" />
+			</div>
+
+			<div class="conteudo">
+				<div class="informacoes ativa" aria-live="polite">
+					<h1>Balerion</h1>
+
+					<p class="descricao">Balerion, chamado de Terror Negro, foi um dragão da Casa Targaryen. Ele foi montado pelo rei Aegon I Targaryen durante a Guerra da Conquista.</p>
+				</div>
+
+				<div class="informacoes" aria-live="polite">
+					<h1>Syrax</h1>
+
+					<p class="descricao">Syrax foi uma dragão-fêmea. Ela foi montada exclusivamente por Rhaenyra Targaryen. Seu nome veio de uma deusa de Valíria.</p>
+				</div>
+
+				<div class="informacoes" aria-live="polite">
+					<h1>Arrax</h1>
+
+					<p class="descricao">Arrax foi um dragão montado pelo príncipe Lucerys Velaryon durante a Dança dos Dragões.</p>
+				</div>
+
+				<div class="informacoes" aria-live="polite">
+					<h1>Caraxes</h1>
+
+					<p class="descricao">Caraxes, também chamado de Wyrm de Sangue e Verme Sangrento, foi o dragão montado pelo príncipe Aemon Targaryen durante o reinado do rei Jaehaerys I Targaryen e, mais tarde, pelo príncipe Daemon Targaryen.</p>
+				</div>
+
+				<div class="informacoes" aria-live="polite">
+					<h1>Seasmoke</h1>
+
+					<p class="descricao">Seasmoke era um dragão cinza-claro. Era grande o bastante para combater durante a Dança dos Dragões, mas ainda era jovem, e mais ágil no ar do que os dragões mais velhos.</p>
+				</div>
+
+				<div class="informacoes" aria-live="polite">
+					<h1>Vermax</h1>
+
+					<p class="descricao">Vermax foi o dragão montado pelo príncipe Jacaerys Velaryon. Ele prosperava e crescia a cada ano, e ficava mal-humorado perto de neve, gelo e frio. A cor de Vermax não é descrita nos livros.</p>
+				</div>
+
+				<div class="informacoes" aria-live="polite">
+					<h1>Vhagar</h1>
+
+					<p class="descricao">Vhagar foi uma dragão-fêmea montada por Visenya durante a Conquista, ao lado de Balerion, de Aegon, o Conquistador, e de Meraxes, de sua irmã Rhaenys.</p>
+				</div>
+
+				<div class="botoes-carrossel" role="group" aria-label="Escolher dragão">
+					<button type="button" class="botao selecionado" aria-label="Balerion" aria-pressed="true"></button>
+					<button type="button" class="botao" aria-label="Syrax" aria-pressed="false"></button>
+					<button type="button" class="botao" aria-label="Arrax" aria-pressed="false"></button>
+					<button type="button" class="botao" aria-label="Caraxes" aria-pressed="false"></button>
+					<button type="button" class="botao" aria-label="Seasmoke" aria-pressed="false"></button>
+					<button type="button" class="botao" aria-label="Vermax" aria-pressed="false"></button>
+					<button type="button" class="botao" aria-label="Vhagar" aria-pressed="false"></button>
+				</div>
+			</div>
+		</main>
+
+		<script src="./src/js/index.js"></script>
+	</body>
+</html>
