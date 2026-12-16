@@ -64,7 +64,6 @@ Na aula, o carrossel funcionava só clicando nas bolinhas. A partir daí, eu acr
 - Fazer uma **animação** simples com `@keyframes`
 - Deixar o site **responsivo** com media queries
 - Ouvir eventos de **teclado** e de **toque** (`keydown`, `touchstart` e `touchend`)
-- Publicar um site com o GitHub Pages
 
 ## 🙏 Créditos
 
