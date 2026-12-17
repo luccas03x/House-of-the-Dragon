@@ -67,4 +67,4 @@ Na aula, o carrossel funcionava só clicando nas bolinhas. A partir daí, eu acr
 
 ## 🙏 Créditos
 
-House of the Dragon, Game of Thrones e os nomes dos personagens pertencem à **HBO** e a **George R. R. Martin**. Esse é um projeto de estudo base criado pelo canal [**Dev em Dobro**](https://www.youtube.com/@DevemDobro), dos irmãos Ricardo e Roberto, na **Semana do Zero ao Programador Contratado**. As imagens dos dragões e a fonte também vieram do material da aula.
+House of the Dragon, Game of Thrones e os nomes dos personagens pertencem à **HBO** e a **George R. R. Martin**. Esse é um projeto de estudo feito acompanhando as aulas da Semana do Zero ao Programador Contratado do [**Dev em Dobro**](https://www.youtube.com/@DevemDobro). As imagens dos dragões e a fonte também vieram do material da aula.
