@@ -40,7 +40,6 @@ Na aula, o carrossel funcionava só clicando nas bolinhas. A partir daí, eu acr
 - **Gesto de arrastar** para os lados no celular.
 - **Texto mais legível no celular**, com um degradê mais escuro e sombra nas letras.
 - **Acessibilidade:** cada bolinha diz o nome do seu dragão para leitores de tela e mostra um contorno quando é selecionada pelo teclado.
-- **Imagens mais leves:** troquei os PNGs por JPGs, e o site caiu de 5,8 MB para cerca de 2 MB.
 - **Ícone** na aba do navegador.
 - **Correções:** o JavaScript procurava a imagem ativa só pela classe `.ativa`, e funcionava apenas porque as imagens vinham antes dos textos no HTML. Agora ele procura `.imagem.ativa` e `.botao.selecionado`. Também corrigi alguns erros de digitação nas descrições.
 
