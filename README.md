@@ -32,6 +32,14 @@ Como usar:
 - **Degradê escuro** por cima da imagem, para o texto ficar legível.
 - **Layout responsivo**, que se ajusta ao computador, ao tablet e ao celular.
 
+## 🛠️ Tecnologias
+
+- HTML
+- CSS
+- JavaScript
+- Git e GitHub
+- GitHub Pages (hospedagem)
+
 ## ➕ O que eu acrescentei
 
 Na aula, o carrossel funcionava só clicando nas bolinhas. A partir daí, eu acrescentei:
@@ -42,14 +50,6 @@ Na aula, o carrossel funcionava só clicando nas bolinhas. A partir daí, eu acr
 - **Acessibilidade:** cada bolinha diz o nome do seu dragão para leitores de tela e mostra um contorno quando é selecionada pelo teclado.
 - **Ícone** na aba do navegador.
 - **Correções:** o JavaScript procurava a imagem ativa só pela classe `.ativa`, e funcionava apenas porque as imagens vinham antes dos textos no HTML. Agora ele procura `.imagem.ativa` e `.botao.selecionado`. Também corrigi alguns erros de digitação nas descrições.
-
-## 🛠️ Tecnologias
-
-- HTML
-- CSS
-- JavaScript
-- Git e GitHub
-- GitHub Pages (hospedagem)
 
 ## 🧠 O que eu aprendi
 
